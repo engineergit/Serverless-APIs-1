@@ -5,7 +5,7 @@
     "appsync-dynamodb-datasource": "bin/appsync-dynamodb-datasource.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "watch": "tsc -w",
     "test": "jest",
     "cdk": "cdk"
